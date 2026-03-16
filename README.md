@@ -11,3 +11,7 @@ Features:
 - Order Items
 - Delivery Partner Assignment
 - REST APIs
+
+## Order API
+
+This API allows users to create orders and add menu items.
